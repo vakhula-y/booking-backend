@@ -1,0 +1,15 @@
+$kind: http-request
+name: http://127.0.0.1:5000/api/users/hotels
+description: ""
+url: http://127.0.0.1:5000/api/users/hotels
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \  \"hotel_name\": \"Grand Hotel Lviv Updated\",\r
+
+    \  \"stars\": 4\r
+
+    }"
+order: 1000
